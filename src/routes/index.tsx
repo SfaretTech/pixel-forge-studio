@@ -141,7 +141,8 @@ function Index() {
         </h2>
         <div className="mt-10 grid gap-5 md:grid-cols-3">
           {pillars.map((pillar, i) => {
-            const Icon = [Gamepad2, Tv, Cpu][i];
+            const icons = [Gamepad2, Tv, Cpu] as const;
+            const Icon = icons[i] ?? Gamepad2;
             return (
               <div
                 key={pillar.title}

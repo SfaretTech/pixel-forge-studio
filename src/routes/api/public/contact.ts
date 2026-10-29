@@ -12,7 +12,7 @@ const contactSchema = z.object({
 function buildMessageText(d: {
   name: string;
   email: string;
-  phone?: string;
+  phone?: string | undefined;
   topic: string;
   message: string;
 }) {

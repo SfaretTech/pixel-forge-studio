@@ -75,7 +75,7 @@ function CentersPage() {
               </Link>
             </Button>
             <Button asChild variant="outline" size="xl">
-              <Link to="#pricing">See pricing</Link>
+              <a href="#pricing">See pricing</a>
             </Button>
           </div>
         </div>
@@ -170,7 +170,8 @@ function CentersPage() {
           </h2>
           <div className="mt-10 grid gap-5 md:grid-cols-3">
             {events.map((event, i) => {
-              const Icon = [Trophy, CalendarDays, Users][i];
+              const icons = [Trophy, CalendarDays, Users] as const;
+              const Icon = icons[i] ?? Trophy;
               return (
                 <div
                   key={event.title}

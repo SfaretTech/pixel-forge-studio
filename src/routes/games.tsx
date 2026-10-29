@@ -38,7 +38,8 @@ const pipeline = [
 ];
 
 function GamesPage() {
-  const [featured, ...rest] = games;
+  const featured = games[0]!;
+  const rest = games.slice(1);
 
   return (
     <div>
