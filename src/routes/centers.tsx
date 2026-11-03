@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, BadgeCheck, CalendarDays, Trophy, Users } from "lucide-react";
+import { ArrowRight, BadgeCheck, CalendarDays, Sparkles, Trophy, Users } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SessionRecommender } from "@/components/session-recommender";
 import {
