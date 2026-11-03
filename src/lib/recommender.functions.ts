@@ -100,6 +100,3 @@ export const getSessionRecommendation = createServerFn({ method: "POST" })
       return { ok: false as const, error: `The concierge is unavailable right now: ${message.slice(0, 160)}` };
     }
   });
-
-// Keep zod in the module's type graph for the validator pipeline.
-export type RecommendationInput = z.infer<typeof recommendationSchema> extends never ? never : never;
