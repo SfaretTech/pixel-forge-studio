@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, BadgeCheck, CalendarDays, Trophy, Users } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { SessionRecommender } from "@/components/session-recommender";
 import {
   centerFeatures,
   events,
@@ -121,8 +122,25 @@ function CentersPage() {
         </div>
       </section>
 
+      {/* AI session recommender */}
+      <section className="mx-auto w-full max-w-6xl px-4 py-20 sm:px-6">
+        <p className="mb-3 flex items-center gap-2 text-xs font-bold uppercase tracking-[0.25em] text-primary">
+          <Sparkles className="size-3.5" /> Powered by RedHu AI
+        </p>
+        <h2 className="max-w-2xl font-display text-3xl font-bold tracking-tight sm:text-4xl">
+          Not sure what to play? Let our concierge decide.
+        </h2>
+        <p className="mt-3 max-w-xl text-muted-foreground">
+          Tell us your favourite genres, squad size and budget — we'll match you to the right games
+          and the smartest session package.
+        </p>
+        <div className="mt-8">
+          <SessionRecommender />
+        </div>
+      </section>
+
       {/* Pricing */}
-      <section id="pricing" className="mx-auto w-full max-w-6xl scroll-mt-20 px-4 py-20 sm:px-6">
+      <section id="pricing" className="mx-auto w-full max-w-6xl scroll-mt-20 border-t border-border/60 px-4 py-20 sm:px-6">
         <h2 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">
           Simple, time-based pricing
         </h2>
