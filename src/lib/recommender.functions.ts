@@ -1,5 +1,6 @@
 import { createOpenAI } from "@ai-sdk/openai";
-import { createServerFn, getRequest } from "@tanstack/react-start";
+import { createServerFn } from "@tanstack/react-start";
+import { getRequest } from "@tanstack/react-start/server";
 import { NoObjectGeneratedError, Output, streamText } from "ai";
 import { z } from "zod";
 import { games, pricing } from "@/data/site";

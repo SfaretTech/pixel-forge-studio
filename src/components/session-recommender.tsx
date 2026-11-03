@@ -29,7 +29,7 @@ export function SessionRecommender() {
 
   const [genres, setGenres] = useState<string[]>([]);
   const [groupSize, setGroupSize] = useState(2);
-  const [budget, setBudget] = useState(BUDGET_OPTIONS[1]);
+  const [budget, setBudget] = useState<string>(BUDGET_OPTIONS[1] ?? BUDGET_OPTIONS[0]);
   const [notes, setNotes] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
